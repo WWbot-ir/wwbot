@@ -1,0 +1,2 @@
+# wwbot
+Rubika War Bot
